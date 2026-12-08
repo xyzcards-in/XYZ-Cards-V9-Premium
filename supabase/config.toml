@@ -1,0 +1,9 @@
+# Public customer endpoints validate QR table mappings server-side.
+[functions.create-order]
+verify_jwt = false
+
+[functions.call-waiter]
+verify_jwt = false
+
+[functions.owner-signup]
+verify_jwt = false
